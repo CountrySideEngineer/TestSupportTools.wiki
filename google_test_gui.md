@@ -6,4 +6,13 @@ the application "google_test_gui" is an application to run test and check the re
 
 1. Click "参照" button and select **.exe** file to run test developed by google_test framework.
 
-![](https://github.com/CountrySideEngineer/TestSupportTools/wiki/google_test_gui/google_test_gui_screen_short_001.png)
+<a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/google_test_gui/google_test_gui_screen_short_002.png" onclick="return hs.expand(this)">
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/google_test_gui/google_test_gui_screen_short_002.png" width="45%"/></a><br>
+
+After selecting the file, view of the application will show the test cases in list like below.
+
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/google_test_gui/google_test_gui_screen_short_003.png" width="45%"/><br>
+
+
+
+2. 
