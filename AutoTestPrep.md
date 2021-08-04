@@ -1,14 +1,11 @@
 ## About
-
 The **"AutoTestPrep"** is a tool to reduce cost/time of unit test (some time called **"component test"**) in software development.
-
 ## Purpose
 
 The **"AutoTestPrep"** generates test driver and stub codes to run unit test based on test design documents.
 This will enable user to get code for the test only by designing it.
 
-## How to user
-
+## How to use
 1. Start tool.
 1. Set the test design file.<br/>
 Drag and drop test design document file into "input(test design file):" area.<br/>
