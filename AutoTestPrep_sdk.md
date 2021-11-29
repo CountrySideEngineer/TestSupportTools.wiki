@@ -1,0 +1,66 @@
+## Develop user custom stub/driver generator.
+**`AutoTestPrep`**  provides a functino to develop and analyse test design document user formatted and generate test stub and driver as plugins.  
+This page describes the procedure for developing a plugin in albeit briefly.  
+  
+## Environment
+The development procedure is in the following environment.  
+If unmatch with yours, exchange and match your environment.  
+  
+|Item|Name|  
+|---|---|  
+|OS|Windows10 Pro(1909)|  
+|IDE|VisualStudioCommunity2019(Version 16.11.4)|  
+|.NET|.NET Framework 4.7|  
+  
+## Developing
+  
+1. Create VisualStudio project
+Start VisualStudio and select *"create new project"* in the dialog.  
+1. Select *"Class library (.NET Framework)"* from project template list, and click *"next"*.  
+1. Set appropriate name and location for the project.  
+Run generate project and VisualStudio will start.  
+1. After starting VisualStudio, right click at *"Refer"* in *"SolutionExplore"*, then start *"Reference manager"* from *"Adding reference"*.  
+1. Click *"Reference"* button at the bottom rigth of the screen and show *"Select file to refer"* view.  
+On the view, select *"StubDriverPlugin.SDK.dll"* at *"bin"* folder AutoTestPrep.exe file contained.  
+After the selection, *"Add"* button to close the view.
+1. *"Reference manager"* will be show again.
+Make sure that *"StubDriverPlugin.SDK.dll"* is checked on the screen, and click *"OK"* button.
+1. Show source code generated when the *"project"* created.
+1. Add **"using"** sentence below:
+<pre>
+using StubDriverPlugin;
+using StubDriverPlugin.Data;
+</pre>  
+9. Implement *"Execute"* method.  
+The method returns a *"PluginOutput" data type object.  
+Implement `SdkSample` class as below:  
+<pre>
+namespace AboutSDK_Sample
+{
+	public class SdkSample : IStubDriverPlugin
+	{
+		public PluginOutput Execute(PluginInput data)
+		{
+			var output = new PluginOutput("This is sample SDK!");
+			return output;
+		}
+	}
+}
+</pre>
+10. Build the solution or project.  
+10. After building application succeeded, a DLL will be generated.
+
+## Register the DLL inot AutoTestPrep
+1. Register the DLL into AutoTestPrep.
+Start AutoTestPrep.exe, then select *"generate"*, and "Custom manager"* from menu bar.
+1. After the selection, *"Register plugin"* view will be displayed.
+Set *"plugin name"* and *"path to DLL file"*.
+The *"path"* can be set by drag and dropping the DLL file into the area.
+Note that the DLL file will be copied the folder the AutoTestPrep execution file located.
+(This means that it is not needed to copy the DLL file in advance.)
+1. After filling in the required fields, push *"register"* button.
+When *"OK"* dialog is displayed, the registration is completed.
+1. Restart *"AutoTestPrep.exe"*, and select *"generate"* in menu bar.
+The registered plugin name will be found under the *"custom"* menu.
+Click the item, and the plugin will be executed, and a dialog which has *"This is sample SDK!"* message will be displayed.
+This means that the plugin has been executed!
