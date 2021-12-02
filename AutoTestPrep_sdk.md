@@ -18,7 +18,7 @@ If unmatch with yours, exchange and match your environment.
 Start VisualStudio and select *"create new project"* in the dialog.
 
 <a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_001.png" onclick="return hs.expand(this)">
-<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_00.png" width="30%"/></a><br>
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_001.png" width="30%"/></a><br>
 
 2. Select *"Class library (.NET Framework)"* from project template list, and click *"next"*.  
 
