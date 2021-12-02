@@ -15,17 +15,44 @@ If unmatch with yours, exchange and match your environment.
 ## Developing
   
 1. Create VisualStudio project
-Start VisualStudio and select *"create new project"* in the dialog.  
-1. Select *"Class library (.NET Framework)"* from project template list, and click *"next"*.  
-1. Set appropriate name and location for the project.  
-Run generate project and VisualStudio will start.  
-1. After starting VisualStudio, right click at *"Refer"* in *"SolutionExplore"*, then start *"Reference manager"* from *"Adding reference"*.  
-1. Click *"Reference"* button at the bottom rigth of the screen and show *"Select file to refer"* view.  
-On the view, select *"StubDriverPlugin.SDK.dll"* at *"bin"* folder AutoTestPrep.exe file contained.  
+Start VisualStudio and select *"create new project"* in the dialog.
+
+<a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_001" onclick="return hs.expand(this)">
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_001" width="30%"/></a><br>
+
+2. Select *"Class library (.NET Framework)"* from project template list, and click *"next"*.  
+
+<a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_002" onclick="return hs.expand(this)">
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_002" width="30%"/></a><br>
+
+3. Set appropriate name and location for the project.  
+After then, click *"Create"* button and run generate project and VisualStudio will start.  
+
+<a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_003" onclick="return hs.expand(this)">
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_003" width="30%"/></a><br>
+
+4. After starting VisualStudio, right click at *"Refer"* in *"SolutionExplore"*, then start *"Reference manager"* from *"Adding reference"*.  
+
+<a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_004" onclick="return hs.expand(this)">
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_004" width="30%"/></a><br>
+
+5. Click *"Reference"* button at the bottom rigth of the screen and show *"Select file to refer"* view.  
+On the view, select *"StubDriverPlugin.SDK.dll"* at *"bin/sdk"* folder AutoTestPrep.exe file contained.  
 After the selection, *"Add"* button to close the view.
-1. *"Reference manager"* will be show again.
+
+<a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_005" onclick="return hs.expand(this)">
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_005" width="30%"/></a><br>
+
+<a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_006" onclick="return hs.expand(this)">
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_006" width="30%"/></a><br>
+
+6. *"Reference manager"* will be show again.
 Make sure that *"StubDriverPlugin.SDK.dll"* is checked on the screen, and click *"OK"* button.
-1. Show source code generated when the *"project"* created.
+
+<a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_007" onclick="return hs.expand(this)">
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_007" width="30%"/></a><br>
+
+7. Show source code generated when the *"project"* created.
 1. Add **"using"** sentence below:
 <pre>
 using StubDriverPlugin;
