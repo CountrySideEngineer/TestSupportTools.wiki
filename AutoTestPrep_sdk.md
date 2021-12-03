@@ -79,15 +79,31 @@ namespace AboutSDK_Sample
 
 ## Register the DLL inot AutoTestPrep
 1. Register the DLL into AutoTestPrep.
-Start AutoTestPrep.exe, then select *"generate"*, and "Custom manager"* from menu bar.
-1. After the selection, *"Register plugin"* view will be displayed.
+Start AutoTestPrep.exe, then select *"generate"*, and *"Custom manager"* from menu bar.
+
+<a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_008.png" onclick="return hs.expand(this)">
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_008.png" width="30%"/></a><br>
+
+2. After the selection, *"Register plugin"* view will be displayed.
 Set *"plugin name"* and *"path to DLL file"*.
 The *"path"* can be set by drag and dropping the DLL file into the area.
+
+<a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_009.png" onclick="return hs.expand(this)">
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_009.png" width="30%"/></a><br>
+
 Note that the DLL file will be copied the folder the AutoTestPrep execution file located.
 (This means that it is not needed to copy the DLL file in advance.)
 1. After filling in the required fields, push *"register"* button.
 When *"OK"* dialog is displayed, the registration is completed.
 1. Restart *"AutoTestPrep.exe"*, and select *"generate"* in menu bar.
 The registered plugin name will be found under the *"custom"* menu.
+
+<a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_010.png" onclick="return hs.expand(this)">
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_010.png" width="30%"/></a><br>
+
 Click the item, and the plugin will be executed, and a dialog which has *"This is sample SDK!"* message will be displayed.
 This means that the plugin has been executed!
+
+<a href="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_011.png" onclick="return hs.expand(this)">
+<img src="https://github.com/CountrySideEngineer/TestSupportTools/wiki/images/AutoTestPrep/AboutSDK/AutoTestPrep_plugin_sdk_screen_short_011.png" width="30%"/></a><br>
+
